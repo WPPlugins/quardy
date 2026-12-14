@@ -1,0 +1,39 @@
+/* Écran WooCommerce > Quardy : mise en page native, seulement la mesure du texte et les espacements. */
+
+.quardy-admin .quardy-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quardy-admin .quardy-title img {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+}
+
+.quardy-admin .quardy-lede {
+    max-width: 65ch;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.quardy-admin h2 {
+    margin-top: 2em;
+}
+
+.quardy-admin .quardy-details {
+    max-width: 640px;
+}
+
+.quardy-admin .quardy-details th {
+    width: 180px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.quardy-admin .quardy-details td {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-variant-numeric: tabular-nums;
+}
